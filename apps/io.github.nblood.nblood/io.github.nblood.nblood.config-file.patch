@@ -1,0 +1,7 @@
+diff --git a/source/blood/src/config.cpp b/source/blood/src/config.cpp
+index a3df474..bc3670a 100644
+--- a/source/blood/src/config.cpp
++++ b/source/blood/src/config.cpp
+@@ -830,1 +830,1 @@ void CONFIG_WriteSettings(void) // save binds and aliases to <cfgname>_settings.
+-        Bsnprintf(filename, ARRAY_SIZE(filename), APPBASENAME "_cvars.cfg");
++        Bsnprintf(filename, ARRAY_SIZE(filename), "%s/%s/%s_cvars.cfg", getenv("XDG_CONFIG_HOME"), APPBASENAME, APPBASENAME);

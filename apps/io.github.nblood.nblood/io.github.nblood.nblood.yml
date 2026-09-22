@@ -58,6 +58,7 @@ modules:
         paths:
           - io.github.nblood.nblood.default-search-path.patch
           - io.github.nblood.nblood.log-path.patch
+          - io.github.nblood.nblood.config-file.patch
     build-commands:
       - make blood -j${FLATPAK_BUILDER_N_JOBS} FORCEDEBUG=1 LF=
       - install -Dm 755 -t ${FLATPAK_DEST}/bin/ nblood ${FLATPAK_ID}.sh
