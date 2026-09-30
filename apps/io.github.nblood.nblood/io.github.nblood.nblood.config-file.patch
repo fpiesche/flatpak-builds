@@ -1,7 +1,53 @@
 diff --git a/source/blood/src/config.cpp b/source/blood/src/config.cpp
-index a3df474..bc3670a 100644
+index a3df474..10d87df 100644
 --- a/source/blood/src/config.cpp
 +++ b/source/blood/src/config.cpp
-@@ -830,1 +830,1 @@ void CONFIG_WriteSettings(void) // save binds and aliases to <cfgname>_settings.
+@@ -41,4 +41,4 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
+-
++#include <filesystem>
+ #ifdef __ANDROID__
+ # include "android.h"
+ #endif
+@@ -827,7 +827,10 @@ void CONFIG_WriteSettings(void) // save binds and aliases to <cfgname>_settings.
+     auto const hasSetupFilename = strcmp(SetupFilename, SETUPFILENAME);
+ 
+-    if (!hasSetupFilename)
++    if (!hasSetupFilename) {
 -        Bsnprintf(filename, ARRAY_SIZE(filename), APPBASENAME "_cvars.cfg");
++        std::filesystem::path config_path = getenv("XDG_CONFIG_HOME");
++        if (!std::filesystem::is_directory(config_path / APPBASENAME) || !std::filesystem::exists(config_path / APPBASENAME)) { std::filesystem::create_directory(config_path / APPBASENAME); }
 +        Bsnprintf(filename, ARRAY_SIZE(filename), "%s/%s/%s_cvars.cfg", getenv("XDG_CONFIG_HOME"), APPBASENAME, APPBASENAME);
++    }
+     else
+     {
+         char const * const ext = strchr(SetupFilename, '.');
+diff --git a/source/blood/src/blood.cpp b/source/blood/src/blood.cpp
+index a3df474..10d87df 100644
+--- a/source/blood/src/blood.cpp
++++ b/source/blood/src/blood.cpp
+@@ -74,2 +74,2 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
+-
++#include <filesystem>
+ #ifdef _WIN32
+@@ -1807,10 +1807,4 @@ int app_main(int argc, char const * const * argv)
+-    if (!hasSetupFilename)
+-        Bsnprintf(buffer, ARRAY_SIZE(buffer), APPBASENAME "_cvars.cfg");
+-    else
+-    {
+-        char const * const ext = strchr(SetupFilename, '.');
+-        if (ext != nullptr)
+-            Bsnprintf(buffer, ARRAY_SIZE(buffer), "%.*s_cvars.cfg", int(ext - SetupFilename), SetupFilename);
+-        else
+-            Bsnprintf(buffer, ARRAY_SIZE(buffer), "%s_cvars.cfg", SetupFilename);
+-    }
++    std::filesystem::path config_path = getenv("XDG_CONFIG_HOME");
++    if (!std::filesystem::is_directory(config_path / APPBASENAME) || !std::filesystem::exists(config_path / APPBASENAME)) { std::filesystem::create_directory(config_path / APPBASENAME); }
++    Bsnprintf(buffer, ARRAY_SIZE(buffer), "%s/%s/%s_cvars.cfg", getenv("XDG_CONFIG_HOME"), APPBASENAME, APPBASENAME);
++    LOG_F(INFO, "Executing %s", buffer);
+diff --git a/Common.mak b/Common.mak
+index e9ab24e..cb52041 100644
+--- a/Common.mak
++++ b/Common.mak
+@@ -472,1 +472,1 @@ COMMONFLAGS :=
+-CXXSTD := -std=gnu++14
++CXXSTD := -std=gnu++17

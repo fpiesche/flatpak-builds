@@ -26,5 +26,5 @@ or copy the Blood game data to <tt><b>${DATADIR}</b></tt>."
   exit 1
 fi
 
-
+cd $DATADIR
 nblood $@

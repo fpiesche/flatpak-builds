@@ -20,9 +20,9 @@ finish-args:
   # ... on Steam Flatpak
   - --filesystem=~/.var/app/com.valvesoftware.Steam/.local/share/Steam/steamapps/common:ro
 
-build-options:
-  strip: true
-  no-debuginfo: true
+# build-options:
+#   strip: true
+#   no-debuginfo: true
 
 cleanup:
   - /include
@@ -58,7 +58,7 @@ modules:
         paths:
           - io.github.nblood.nblood.default-search-path.patch
           - io.github.nblood.nblood.log-path.patch
-          - io.github.nblood.nblood.config-file.patch
+          # - io.github.nblood.nblood.config-file.patch
     build-commands:
       - make blood -j${FLATPAK_BUILDER_N_JOBS} FORCEDEBUG=1 LF=
       - install -Dm 755 -t ${FLATPAK_DEST}/bin/ nblood ${FLATPAK_ID}.sh
