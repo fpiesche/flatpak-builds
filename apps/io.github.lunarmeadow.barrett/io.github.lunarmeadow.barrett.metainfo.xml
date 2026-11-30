@@ -58,8 +58,12 @@
     <keyword>sci-fi</keyword>
   </keywords>
   <releases>
-    <release version="1.3-beta" date="2026-06-14">
+    <release version="1.3.1-beta" date="2026-11-30">
+      <url type="details">https://github.com/lunarmeadow/barrett/releases/tag/v1.3.1-beta</url>
       <description></description>
+    </release>
+    <release version="1.3-beta" date="2026-06-14">
+      <description/>
     </release>
     <release version="1.2-beta" date="2026-02-12">
       <description/>

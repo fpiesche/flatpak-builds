@@ -75,8 +75,8 @@ modules:
           version-query: .tag_name | sub("^r"; "")
           url-query: .tarball_url
       - type: archive
-        url: https://api.github.com/repos/lunarmeadow/barrett/tarball/v1.3-beta
-        sha256: cd69ab6b3372e20b748cd5984bb7c4c250fb64cb3f55b88051b35b72cfdd7c15
+        url: https://api.github.com/repos/lunarmeadow/barrett/tarball/v1.3.1-beta
+        sha256: 9fc6e9861fdc36ea036f9653a70d894c86ccb120dc7e2fa7e3f8c11604316f75
         dest-filename: barrett.tar.gz
         x-checker-data:
           type: json
