@@ -83,7 +83,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/FWGS/xash3d-fwgs
-        commit: c33bd133e3f643eaa71e7786a55e85d8ea474ffb
+        commit: 3d77ee35e9a2d279e103c457a46d6402b2d09169
         x-checker-data:
           type: json
           url: https://api.github.com/repos/FWGS/xash3d-fwgs/releases/tags/continuous
