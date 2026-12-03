@@ -98,9 +98,9 @@ modules:
     builddir: true
     sources:
       - type: archive
-        url: https://api.github.com/repos/dsda-org/dsda-doom/tarball/v0.30.1
+        url: https://api.github.com/repos/dsda-org/dsda-doom/tarball/v0.30.2
         dest-filename: dsda-doom.tar.gz
-        sha256: f82f993d9d1fc1d62ffd318ebd5f333b067150c8f7114009cc78c4f46524295f
+        sha256: 8439a877b097b7fd1bf45682744a6884deddea90302edc3fe8a024085ba42731
         x-checker-data:
           type: json
           url: https://api.github.com/repos/dsda-org/dsda-doom/releases
@@ -118,9 +118,9 @@ modules:
     subdir: src
     sources:
       - type: archive
-        url: https://api.github.com/repos/dsda-org/dsda-launcher/tarball/v1.5.2
+        url: https://api.github.com/repos/Pedro-Beirao/dsda-launcher/tarball/v1.5.3
         dest-filename: dsda-doom-launcher.tar.gz
-        sha256: 95cf743c3a0f5eaefe13403d5f0699fd3e004f0bd70e60cd4a3669a352dac87e
+        sha256: 571929bdad8795924c764c35724c5400adc0a1a727226edbafebb52e2bac1c58
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Pedro-Beirao/dsda-launcher/releases/latest
