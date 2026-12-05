@@ -46,9 +46,9 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://api.github.com/repos/davea42/libdwarf-code/tarball/v2.3.3
+        url: https://api.github.com/repos/davea42/libdwarf-code/tarball/v2.3.4
         dest-filename: libdwarf.tar.gz
-        sha256: 1341cc4f086b01fa508288d589b77dd3caedb2724dc930ae24f55d5bb4ff055b
+        sha256: b5b4acecf9884397e543a25f0c4f58b8aa76510b792fe05ada675953de08aaa3
         x-checker-data:
           type: json
           url: https://api.github.com/repos/davea42/libdwarf-code/releases/latest
