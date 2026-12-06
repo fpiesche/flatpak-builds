@@ -69,10 +69,11 @@ modules:
     config-opts:
       - -DUSE_DISCORD_RICH_PRESENCE=OFF
       - -DVITA3K_FORCE_SYSTEM_BOOST=ON
+      # - -DVITA3K_USE_SYSTEM_SDL=ON
     sources:
       - type: git
         url: https://github.com/vita3k/Vita3K.git
-        commit: 54aefe55f2ce7206e149a0a80c34f0a80226aa32
+        commit: fd8a0bb21dfbf1ac7cdde590d7c71dfad0f7418c
         x-checker-data:
           type: json
           url: https://api.github.com/repos/vita3k/vita3k/tags
@@ -82,4 +83,4 @@ modules:
           - org.vita3k.vita3k.no-tracy-on-relwithdbginfo.patch
           - org.vita3k.vita3k.use-system-ffmpeg.patch
           - org.vita3k.vita3k.use-system-fmtlib.patch
-          - org.vita3k.vita3k.use-system-sdl.patch
+          # - org.vita3k.vita3k.use-system-sdl.patch
