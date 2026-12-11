@@ -108,7 +108,7 @@ modules:
       - type: git
         url: https://github.com/ptitSeb/gl4es
         dest: 3rdparty/gl4es/gl4es
-        commit: 8b1a3da5d2331d0f88b70be25963182d46eed857
+        commit: c32ca4a966f8d9bb846d02c6c59f2b5689b94825
         x-checker-data:
           type: json
           url: https://api.github.com/repos/ptitSeb/gl4es/branches/master
