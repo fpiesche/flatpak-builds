@@ -46,8 +46,8 @@ modules:
       - -DBOOST_INCLUDE_LIBRARIES=filesystem;icl;variant
     sources:
       - type: archive
-        url: https://github.com/boostorg/boost/releases/download/boost-1.93.0.beta1/boost-1.93.0.beta1-cmake.tar.xz
-        sha256: f018cbf416ab0a302e41c7220c286f14e234a8244864d07a97d70b02d5435ee9
+        url: https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-cmake.tar.xz
+        sha256: 86e28244650fe9204838a7e74fd08e3a31ba4913cafe9cd9e4da30fa192646e5
         x-checker-data:
           type: json
           url: https://api.github.com/repos/boostorg/boost/releases/latest
@@ -72,7 +72,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/vita3k/Vita3K.git
-        commit: 54aefe55f2ce7206e149a0a80c34f0a80226aa32
+        commit: 3bae7db7966341688c93a7a42ab5c6f12edf33c3
         x-checker-data:
           type: json
           url: https://api.github.com/repos/vita3k/vita3k/tags
