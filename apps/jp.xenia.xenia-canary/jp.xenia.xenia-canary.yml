@@ -38,8 +38,8 @@ modules:
       - -DSPIRV_HEADERS_ENABLE_TESTS=OFF
     sources:
       - type: archive
-        url: https://api.github.com/repos/KhronosGroup/SPIRV-Tools/zipball/refs/tags/vulkan-sdk-1.4.363.0
-        sha256: d84ff36d57d9226e60b3a647b0b0fc6742742e20f57a35d28b42d178eb24d998
+        url: https://api.github.com/repos/KhronosGroup/SPIRV-Tools/zipball/refs/tags/vulkan-sdk-1.4.370.0
+        sha256: eb9776db814eb58561bb67740395b2f17e9c090246ebf9b8857934034f844e61
         dest-filename: spirv-tools.zip
         x-checker-data:
           type: json
@@ -47,8 +47,8 @@ modules:
           version-query: .[0].name | sub("vulkan-sdk-"; "")
           url-query: .[0].zipball_url
       - type: archive
-        url: https://api.github.com/repos/KhronosGroup/SPIRV-Headers/zipball/refs/tags/vulkan-sdk-1.4.363.0
-        sha256: b45b132e8dd113124531a6308133d02e444f0e2079cb3039567a658834efdcb2
+        url: https://api.github.com/repos/KhronosGroup/SPIRV-Headers/zipball/refs/tags/vulkan-sdk-1.4.370.0
+        sha256: 5c554e5b0c1f1e4af82a01a9ffbfc58b6ca38a734d0aec98f1b22b3b83219b33
         dest-filename: spirv-headers.zip
         dest: external/spirv-headers
         x-checker-data:
