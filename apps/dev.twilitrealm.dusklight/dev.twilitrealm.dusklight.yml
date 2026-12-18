@@ -23,9 +23,9 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-linux-x86_64.AppImage
+        url: https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-linux-x86_64.AppImage
         dest-filename: Dusklight.AppImage
-        sha256: 87ec251963c984ad2b3ac075281431d2221db2297dc19f2ab5daad92e969fc06
+        sha256: 63f677eb2514ac7763aca1d52618a7e991d939181f55781c7d433dd955d06cfd
         x-checker-data:
           type: json
           url: https://api.github.com/repos/TwilitRealm/dusklight/releases/latest
@@ -34,9 +34,9 @@ modules:
       - type: file
         only-arches:
           - aarch64
-        url: https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-linux-arm64.AppImage
+        url: https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-linux-arm64.AppImage
         dest-filename: Dusklight.AppImage
-        sha256: 7f7d72054847277afccdddb93f7cca4e3b730768da64e30a4cdd6774c23bdbf9
+        sha256: 67bda4c9705b8855625f48ae3e1443282113344bb60107f5ade36aaa2d18a67d
         x-checker-data:
           type: json
           url: https://api.github.com/repos/TwilitRealm/dusklight/releases/latest
