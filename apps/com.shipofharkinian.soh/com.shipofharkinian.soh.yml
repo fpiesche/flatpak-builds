@@ -23,8 +23,8 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie.appimage
-        sha256: 47fd60f9b1b50be4382c811d6943b9bd29d666e4e07250dac70926c6fd1fd38c
+        url: https://github.com/HarbourMasters/Shipwright/releases/download/9.3.3/SoH-Dewey-Delta.appimage
+        sha256: 31f2acdb490b4655c7de48238bd968ed5c45ec8bb998fce15355b606d37b1eb2
         dest-filename: soh.appimage
         x-checker-data:
           type: json
