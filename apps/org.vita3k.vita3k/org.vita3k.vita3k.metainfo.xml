@@ -24,6 +24,8 @@
   <url type="help">https://vita3k.org/quickstart.html</url>
   <description>
     <p>Vita3K is the world's first functional experimental open-source PlayStation Vita emulator for Windows, Linux, macOS and Android.</p>
+    <p>This package has been superseded by upstream AppImage builds as the base requirements for Vita3K have become
+      unmanageable with existing Flatpak runtimes.</p>
   </description>
   <screenshots>
     <screenshot type="default">

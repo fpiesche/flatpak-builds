@@ -1,3 +1,4 @@
 {
-    "_submission-status": "Unsuitable for Flathub: no stable releases yet"
+  "end-of-life": "This package has been obsoleted in favour of upstream AppImage builds.",
+  "_submission-status": "Unsuitable for Flathub: no stable releases yet"
 }
