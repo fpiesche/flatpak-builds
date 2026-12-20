@@ -24,7 +24,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/kanjitalk755/macemu.git
-        commit: 734d56f7a907cc3d93ef0a78dfaa3415680c546d
+        commit: 983210661bd49902dd51ff43cea7e234a8a257b4
         x-checker-data:
           type: json
           url: https://api.github.com/repos/kanjitalk755/macemu/branches/master
