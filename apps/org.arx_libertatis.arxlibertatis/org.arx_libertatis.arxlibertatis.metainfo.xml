@@ -16,7 +16,7 @@
   <launchable type="desktop-id">org.arx_libertatis.arxlibertatis.desktop</launchable>
   <url type="homepage">https://www.arx-libertatis.org/</url>
   <url type="bugtracker">https://bugs.arx-libertatis.org/</url>
-  <url type="help">https://wiki.arx-libertatis.org/FAQ</url>
+<!--   <url type="help">https://wiki.arx-libertatis.org/FAQ</url> -->
   <url type="vcs-browser">https://github.com/arx/ArxLibertatis</url>
   <url type="contact">https://arx-libertatis.org/contact</url>
   <description>
