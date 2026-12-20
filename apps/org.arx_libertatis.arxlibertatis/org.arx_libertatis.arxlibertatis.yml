@@ -1,6 +1,6 @@
 app-id: org.arx_libertatis.arxlibertatis
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: arx
 
@@ -9,7 +9,8 @@ finish-args:
   - --device=all
   # X11 + XShm access
   - --share=ipc
-  - --socket=x11
+  - --socket=wayland
+  - --socket=fallback-x11
   # Audio
   - --socket=pulseaudio
   # Data path
@@ -43,30 +44,20 @@ modules:
       - -DBOOST_INCLUDE_LIBRARIES=algorithm;circular_buffer;crc;date_time;foreach;format;interprocess;math;program_options
     sources:
       - type: archive
-        url: https://github.com/boostorg/boost/releases/download/boost-1.93.0.beta1/boost-1.93.0.beta1-cmake.tar.xz
-        sha256: f018cbf416ab0a302e41c7220c286f14e234a8244864d07a97d70b02d5435ee9
+        url: https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-cmake.tar.xz
+        sha256: 86e28244650fe9204838a7e74fd08e3a31ba4913cafe9cd9e4da30fa192646e5
         x-checker-data:
           type: json
           url: https://api.github.com/repos/boostorg/boost/releases/latest
           version-query: .tag_name | sub("boost-"; "")
           url-query: .assets[] | select(.name | test("^boost-.*-cmake.tar.xz$")).browser_download_url
 
-  - name: freetype
-    buildsystem: meson
-    sources:
-      - type: archive
-        url: https://download-mirror.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.xz
-        sha256: 93cd47eb719c325107f2d3cf087d06299e944c3b48a40b55537302304dea1dd5
-        dest-filename: freetype.tar.xz
-        x-checker-data:
-          type: anitya
-          project-id: 854
-          url-template: https://download-mirror.savannah.gnu.org/releases/freetype/freetype-$version.tar.xz
-
   - name: glm
     buildsystem: simple
     build-commands:
       - cp -r glm /app/include
+    config-opts:
+      - -DGLM_ENABLE_CXX_20=ON
     sources:
       - type: archive
         url: https://api.github.com/repos/g-truc/glm/tarball/1.0.3
@@ -85,6 +76,7 @@ modules:
       - --buildtype=debugoptimized
       - --default-library=static
       - -Dtests=false
+      - -Dx11=false
     sources:
       - type: archive
         url: https://api.github.com/repos/anholt/libepoxy/tarball/1.5.10
@@ -93,21 +85,6 @@ modules:
         x-checker-data:
           type: json
           url: https://api.github.com/repos/anholt/libepoxy/releases/latest
-          version-query: .tag_name
-          url-query: .tarball_url
-
-  - name: openal-soft
-    buildsystem: cmake-ninja
-    config-opts:
-      - -DALSOFT_EXAMPLES=OFF
-    sources:
-      - type: archive
-        url: https://api.github.com/repos/kcat/openal-soft/tarball/1.25.2
-        sha256: 9f673b0fc7b3cf123c21baeffb392abf20d267bb1cdf95ac49cd60a7c8005812
-        dest-filename: openal-soft.tar.gz
-        x-checker-data:
-          type: json
-          url: https://api.github.com/repos/kcat/openal-soft/releases/latest
           version-query: .tag_name
           url-query: .tarball_url
 
