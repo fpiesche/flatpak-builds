@@ -57,8 +57,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/gdraheim/zziplib/archive/refs/tags/v0.13.80.tar.gz
-        sha256: 21f40d111c0f7a398cfee3b0a30b20c5d92124b08ea4290055fbfe7bdd53a22c
+        url: https://github.com/gdraheim/zziplib/archive/refs/tags/v0.13.81.tar.gz
+        sha256: 264f3d07d66fa32b2d18918c85de702242913970f3bdfaa349d13b0ebf9b3976
         x-checker-data:
           type: anitya
           project-id: 13802
