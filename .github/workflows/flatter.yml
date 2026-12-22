@@ -238,6 +238,7 @@ jobs:
           upload-bundles: false
 
       - name: Lint build directory
+        if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
         run: |
           flatpak install -y org.flatpak.Builder
           echo "::group::Exceptions for ${{ matrix.app }}"
