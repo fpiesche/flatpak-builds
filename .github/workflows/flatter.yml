@@ -199,9 +199,9 @@ jobs:
       matrix: ${{fromJson(needs.builds.outputs.matrix)}}
       fail-fast: false
     steps:
-      - name: Ensure unzip is present
+      - name: Ensure unzip and jq are present
         if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
-        run: dnf install -y unzip
+        run: dnf install -y unzip jq
 
       - name: Checkout
         if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
@@ -237,13 +237,14 @@ jobs:
           gpg-sign: ${{ steps.gpg.outputs.fingerprint }}
           upload-bundles: false
 
-      - name: Upload build dir as artifact
-        if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
-        uses: actions/upload-artifact@v7
-        with:
-          path: _build
-          name: ${{ matrix.app.appid }}_${{ matrix.arch.name }}_builddir.zip
-          retention-days: 1
+      - name: Lint build directory
+        run: |
+          flatpak install -y org.flatpak.Builder
+          echo "::group::Exceptions for ${{ matrix.app }}"
+          jq '."${{ matrix.app }}"' exceptions.json
+          echo "::endgroup::"
+          flatpak run --command=flatpak-builder-lint org.flatpak.Builder \
+            --exceptions --user-exceptions exceptions.json builddir _build
 
       - name: Upload repo as artifact
         if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
@@ -268,46 +269,6 @@ jobs:
           path: ${{ matrix.app.appid }}_${{ matrix.arch.name }}.flatpak
           name: ${{ matrix.app.appid }}_${{ matrix.arch.name }}.flatpak
 
-  builddir-lint:
-    name: ${{ matrix.app.appid }} ${{ matrix.arch.name }} builddir lint
-    needs:
-      - builds
-      - flatter
-    runs-on: ${{ matrix.arch.runner }}
-    container: ghcr.io/flathub/flatpak-builder-lint:latest
-    strategy:
-      matrix: ${{fromJson(needs.builds.outputs.matrix)}}
-      fail-fast: false
-    steps:
-
-      - name: Checkout
-        if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
-        uses: actions/checkout@v7
-        with:
-          submodules: true
-          ref: ${{ github.ref }}
-
-      - name: Download ${{ matrix.app.appid }}_${{ matrix.arch.name }}_builddir.zip
-        if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
-        uses: actions/download-artifact@v8
-        with:
-          name: ${{ matrix.app.appid }}_${{ matrix.arch.name }}_builddir.zip
-          path: _build
-
-      - name: Lint build dir
-        if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
-        run: |
-          echo "::group::Exceptions for ${{ matrix.app }}"
-          jq '."${{ matrix.app }}"' exceptions.json
-          echo "::endgroup::"
-          flatpak-builder-lint --exceptions --user-exceptions exceptions.json builddir _build
-
-      - name: Delete builddir artifact
-        if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
-        uses: geekyeggo/delete-artifact@v6
-        with:
-          name: ${{ matrix.app.appid }}_${{ matrix.arch.name }}_builddir.zip
-
   merge:
     name: Merge PR
     if: ${{ github.event_name == 'pull_request' }}
@@ -316,7 +277,6 @@ jobs:
       - build-site
       - metainfo-lint
       - flatter
-      - builddir-lint
     permissions:
       pull-requests: write
       contents: write
@@ -335,7 +295,6 @@ jobs:
       - build-site
       - metainfo-lint
       - flatter
-      - builddir-lint
     permissions:
       pages: write
       contents: write
