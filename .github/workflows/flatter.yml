@@ -295,7 +295,6 @@ jobs:
       - build-site
       - metainfo-lint
       - flatter
-      - builddir-lint
     permissions:
       pages: write
       contents: write
