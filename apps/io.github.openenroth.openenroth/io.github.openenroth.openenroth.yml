@@ -1,6 +1,6 @@
 app-id: io.github.openenroth.openenroth
 runtime: org.freedesktop.Platform
-runtime-version: &runtime-version '25.08'
+runtime-version: &runtime-version '26.08'
 sdk: org.freedesktop.Sdk
 command: io.github.openenroth.openenroth.sh
 
@@ -17,7 +17,7 @@ cleanup-commands:
   - mkdir -p ${FLATPAK_DEST}/lib/ffmpeg
 
 sdk-extensions:
-  - org.freedesktop.Sdk.Extension.llvm20
+  - org.freedesktop.Sdk.Extension.llvm22
 
 add-extensions:
   org.freedesktop.Platform.ffmpeg-full:
@@ -62,8 +62,8 @@ modules:
     buildsystem: cmake-ninja
     builddir: true
     build-options:
-      append-path: /usr/lib/sdk/llvm20/bin
-      prepend-ld-library-path: /usr/lib/sdk/llvm20/lib
+      append-path: /usr/lib/sdk/llvm22/bin
+      prepend-ld-library-path: /usr/lib/sdk/llvm22/lib
     config-opts:
       - -DOE_BUILD_TESTS=OFF
       - -DOE_BUILD_TOOLS=OFF
@@ -72,8 +72,8 @@ modules:
       - -DOE_USE_PREBUILT_DEPENDENCIES=OFF
       - -DCMAKE_BUILD_TYPE=Release
       - -DCMAKE_LINKER=lld
-      # - -DCMAKE_C_COMPILER=clang
-      # - -DCMAKE_CXX_COMPILER=clang++
+      - -DCMAKE_C_COMPILER=clang
+      - -DCMAKE_CXX_COMPILER=clang++
     sources:
       - type: git
         url: https://github.com/OpenEnroth/OpenEnroth.git
