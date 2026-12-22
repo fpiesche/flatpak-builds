@@ -199,9 +199,9 @@ jobs:
       matrix: ${{fromJson(needs.builds.outputs.matrix)}}
       fail-fast: false
     steps:
-      - name: Ensure unzip is present
+      - name: Ensure unzip and jq are present
         if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
-        run: dnf install -y unzip
+        run: dnf install -y unzip jq
 
       - name: Checkout
         if: ${{ contains(matrix.app.only-arches, matrix.arch.name) }}
