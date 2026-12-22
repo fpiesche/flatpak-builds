@@ -59,8 +59,18 @@
     <keyword>decompile</keyword>
   </keywords>
   <releases>
-    <release version="v2.0.1" date="2026-09-20">
+    <release version="v2.0.4" date="2026-12-18">
+      <url type="details">https://github.com/TwilitRealm/dusklight/releases/tag/v2.0.4</url>
       <description></description>
+    </release>
+    <release version="v2.0.3" date="2026-09-30">
+      <description/>
+    </release>
+    <release version="v2.0.2" date="2026-09-25">
+      <description/>
+    </release>
+    <release version="v2.0.1" date="2026-09-20">
+      <description/>
     </release>
     <release version="v2.0.0" date="2026-09-18">
       <description/>

@@ -32,7 +32,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/elasota/Aerofoil.git
-        commit: ba2a3628d28128da6c63b9af75274f3ca9dad182
+        commit: fee191e5f7845f042601a4955bdc46d0cfe4ee78
         x-checker-data:
           type: json
           url: https://api.github.com/repos/elasota/Aerofoil/branches/master

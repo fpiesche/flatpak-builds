@@ -65,6 +65,17 @@
     <keyword>recompile</keyword>
   </keywords>
   <releases>
+    <release version="9.3.3" date="2026-12-19">
+      <url type="details">https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.3</url>
+      <description></description>
+    </release>
+    <release version="9.3.2" date="2026-12-07">
+      <url type="details">https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.2</url>
+      <description/>
+    </release>
+    <release version="9.3.1" date="2026-10-18">
+      <description/>
+    </release>
     <release version="9.2.3" date="2026-04-14">
       <url>https://github.com/HarbourMasters/Shipwright/releases/tag/9.2.3</url>
     </release>
@@ -78,5 +89,5 @@
       <url>https://github.com/HarbourMasters/Shipwright/releases/tag/9.2.0</url>
     </release>
   </releases>
-  <content_rating type="oars-1.1" />
+  <content_rating type="oars-1.1"/>
 </component>

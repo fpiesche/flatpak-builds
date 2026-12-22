@@ -45,8 +45,8 @@ modules:
       - -DBOOST_INCLUDE_LIBRARIES=algorithm;filesystem;iostreams;iterator;lockfree;property_tree;system;tokenizer;unordered;uuid
     sources:
       - type: archive
-        url: https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-cmake.tar.xz
-        sha256: 9bed76128d4e46755dbe818487788c6fceb6f72b378f4daa49b7e1e600d9088d
+        url: https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-cmake.tar.xz
+        sha256: 86e28244650fe9204838a7e74fd08e3a31ba4913cafe9cd9e4da30fa192646e5
         x-checker-data:
           type: json
           url: https://api.github.com/repos/boostorg/boost/releases/latest
@@ -57,8 +57,8 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/gdraheim/zziplib/archive/refs/tags/v0.13.80.tar.gz
-        sha256: 21f40d111c0f7a398cfee3b0a30b20c5d92124b08ea4290055fbfe7bdd53a22c
+        url: https://github.com/gdraheim/zziplib/archive/refs/tags/v0.13.81.tar.gz
+        sha256: 264f3d07d66fa32b2d18918c85de702242913970f3bdfaa349d13b0ebf9b3976
         x-checker-data:
           type: anitya
           project-id: 13802
@@ -69,8 +69,8 @@ modules:
     subdir: miniupnpc
     sources:
       - type: archive
-        sha256: 8cf2c833b3e76fc4893ff29c2a376e3394962449e5970e373c0a91421724d222
-        url: https://github.com/miniupnp/miniupnp/archive/refs/tags/miniupnpc_2_3_3.tar.gz
+        sha256: 62858cfe25077481f53c54de51006f0e4eeb4528ddc81396d5fd37d5b664c9e2
+        url: https://github.com/miniupnp/miniupnp/archive/refs/tags/miniupnpc_2_3_5.tar.gz
         x-checker-data:
           type: anitya
           project-id: 1986
@@ -86,8 +86,8 @@ modules:
       - --prefix=/app
     sources:
       - type: archive
-        url: https://sourceforge.net/projects/asio/files/asio/1.38.2%20(Stable)/asio-1.38.2.tar.gz
-        sha256: 4893ad026013d1f64bf111c606e6abd857bb953823a4744e449969f1063fd9ce
+        url: https://sourceforge.net/projects/asio/files/asio/1.40.0%20(Stable)/asio-1.40.0.tar.gz
+        sha256: dd93cb67adcf577f67685274a81d0dc5ed18a9c2b13acea6d0c44632a595f346
         x-checker-data:
           type: anitya
           project-id: 117
@@ -106,9 +106,9 @@ modules:
       - --with-miniupnpc
     sources:
       - type: archive
-        url: https://api.github.com/repos/Aleph-One-Marathon/alephone/tarball/release-20250829
+        url: https://api.github.com/repos/Aleph-One-Marathon/alephone/tarball/release-20260930
         dest-filename: alephone.tar.gz
-        sha256: 29a5c5592a630b58941ca7161f380371ea4a45c3ba9b17d5f3e892c81ee4a1b6
+        sha256: 22629b23cc995f8e6a64594166287a93a2a2a9acd7a98b07fbc7a92b954272f4
         x-checker-data:
           type: json
           url: https://api.github.com/repos/aleph-one-marathon/alephone/releases/latest
@@ -117,8 +117,8 @@ modules:
       - type: file
         path: org.lhowon.alephone.metainfo.xml
       - type: extra-data
-        url: https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20250829/Marathon-20250829-Data.zip
-        sha256: 644fa202a8df19fd5c36b8c4bc3777c33afd291e2874669defc1819d8e132620
+        url: https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/Marathon-20260930-Data.zip
+        sha256: d598daaf7e300df6c7097e603b7d68307c4a2ca66488cbe436cd88d5de23f84e
         size: 26408514
         filename: marathon-data.zip
         x-checker-data:
@@ -127,8 +127,8 @@ modules:
           version-query: .tag_name
           url-query: .assets[] | select(.name | test("^Marathon-.*-Data.zip")).browser_download_url
       - type: extra-data
-        url: https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20250829/Marathon2-20250829-Data.zip
-        sha256: cac0ce7bd37b91f5da15ad63be1b6131e1f75496906e8fd6af20f0bb1ab86cf9
+        url: https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/Marathon2-20260930-Data.zip
+        sha256: a302f925d41f8ec46e3eb6c9a002381fd0af451be219b2ad646ba332d7d1387a
         size: 28902408
         filename: marathon2-data.zip
         x-checker-data:
@@ -137,8 +137,8 @@ modules:
           version-query: .tag_name
           url-query: .assets[] | select(.name | test("^Marathon2-.*-Data.zip")).browser_download_url
       - type: extra-data
-        url: https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20250829/MarathonInfinity-20250829-Data.zip
-        sha256: 8b6ba6b2ca9714a2235b3063281f176ccd27a2e23b96c014f5c700d9a222a018
+        url: https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/MarathonInfinity-20260930-Data.zip
+        sha256: 782868c5de765e8fc519ba08a09356624765f1df77f62e571023f0a76858b563
         size: 31852152
         filename: marathon-infinity-data.zip
         x-checker-data:

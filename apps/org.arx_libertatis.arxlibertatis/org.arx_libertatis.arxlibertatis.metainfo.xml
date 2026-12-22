@@ -16,7 +16,7 @@
   <launchable type="desktop-id">org.arx_libertatis.arxlibertatis.desktop</launchable>
   <url type="homepage">https://www.arx-libertatis.org/</url>
   <url type="bugtracker">https://bugs.arx-libertatis.org/</url>
-  <url type="help">https://wiki.arx-libertatis.org/FAQ</url>
+<!--   <url type="help">https://wiki.arx-libertatis.org/FAQ</url> -->
   <url type="vcs-browser">https://github.com/arx/ArxLibertatis</url>
   <url type="contact">https://arx-libertatis.org/contact</url>
   <description>
@@ -33,36 +33,24 @@
   </description>
   <screenshots>
     <screenshot type="default">
-      <image type="source">https://wiki.arx-libertatis.org/images/5/59/Jumping.jpg</image>
+      <image type="source">https://arx-libertatis.org/releases/images/1.1/jumping.jpg</image>
       <caption>Platforms over lava in the Dwarven level</caption>
     </screenshot>
     <screenshot>
-      <image type="source">https://wiki.arx-libertatis.org/images/3/37/Korean.jpg</image>
+      <image type="source">https://arx-libertatis.org/releases/images/1.1/korean.jpg</image>
       <caption>Korean character creation screen</caption>
     </screenshot>
     <screenshot>
-      <image type="source">https://wiki.arx-libertatis.org/images/e/e5/Cinematic.jpg</image>
-      <caption>Cutscene screenshot</caption>
+      <image type="source">https://arx-libertatis.org/releases/images/1.2/interface.jpg</image>
+      <caption>Widescreen support with proper UI scaling</caption>
     </screenshot>
     <screenshot>
-      <image type="source">https://wiki.arx-libertatis.org/images/3/31/Gambling.jpg</image>
-      <caption>Gambling is a part of the game, too</caption>
+      <image type="source">https://arx-libertatis.org/releases/images/1.2/items.jpg</image>
+      <caption>Fixes for maps with large numbers of items</caption>
     </screenshot>
     <screenshot>
-      <image type="source">https://wiki.arx-libertatis.org/images/8/8e/Tavern.jpg</image>
-      <caption>The Yellow Tulip</caption>
-    </screenshot>
-    <screenshot>
-      <image type="source">https://wiki.arx-libertatis.org/images/9/98/Troll_vs_Black_Thing.jpg</image>
-      <caption>Troll vs. Black Thing</caption>
-    </screenshot>
-    <screenshot>
-      <image type="source">https://wiki.arx-libertatis.org/images/b/b4/Outpost.jpg</image>
-      <caption>The Human Outpost</caption>
-    </screenshot>
-    <screenshot>
-      <image type="source">https://wiki.arx-libertatis.org/images/d/d7/Polsius_%28imprisoned%29.jpg</image>
-      <caption>Polsius in his cell</caption>
+      <image type="source">https://arx-libertatis.org/releases/images/1.2/casting.jpg</image>
+      <caption>High resolution graphics with a modern HUD</caption>
     </screenshot>
   </screenshots>
   <categories>
