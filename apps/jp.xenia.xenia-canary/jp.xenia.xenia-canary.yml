@@ -73,7 +73,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/xenia-canary/xenia-canary.git
-        commit: 7dc8aa40101ea06bfc3725cd6ad0ee0ae0a89f8e
+        commit: 96f18284bd913999dd51bd12db318ec7463eb1f1
         x-checker-data:
           type: json
           url: https://api.github.com/repos/xenia-canary/xenia-canary/branches/canary_experimental
