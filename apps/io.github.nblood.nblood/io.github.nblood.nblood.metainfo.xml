@@ -48,7 +48,11 @@
     <keyword>source port</keyword>
   </keywords>
   <releases>
-    <release version="r14388" date="2026-09-14" />
+    <release version="14397" date="2026-12-23">
+      <url type="details">https://github.com/NBlood/NBlood/releases/tag/r14397</url>
+      <description></description>
+    </release>
+    <release version="r14388" date="2026-09-14"/>
   </releases>
   <content_rating type="oars-1.1">
     <content_attribute id="violence-cartoon">intense</content_attribute>
