@@ -47,8 +47,8 @@ modules:
         path: io.github.nblood.nblood.sh
       - type: git
         url: https://github.com/NBlood/NBlood
-        tag: r14388
-        commit: 497385d64b97f4fd13b6efb3929df0f2ab3adc87
+        tag: r14397
+        commit: af094bfa6b6f29df6ac45ab72138e92ac00ca583
         x-checker-data:
           type: json
           url: https://api.github.com/repos/NBlood/NBlood/releases
