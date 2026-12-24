@@ -29,9 +29,9 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
-        url: https://github.com/Mindwerks/wildmidi/releases/download/wildmidi-0.5.1/wildmidi-0.5.1.tar.gz
+        url: https://github.com/Mindwerks/wildmidi/releases/download/wildmidi-0.5.2/wildmidi-0.5.2.tar.gz
         dest-filename: wildmidi.tar.gz
-        sha256: 43d546315612a81669bae9875e3b7819b03c5ace9d42feb8da5c8e632a98ad8c
+        sha256: ef16a02f0701f91535df638a15962b8143826df8b8da29f16791e470ed6f3593
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Mindwerks/wildmidi/releases/latest
