@@ -67,8 +67,8 @@ modules:
       - -DCMAKE_CXX_FLAGS=-DSHARE_DIR=\"/app/share\"
     sources:
       - type: archive
-        url: https://api.github.com/repos/UZDoom/UZDoom/tarball/refs/tags/5.0.4
-        sha256: df6daba253e47aa0579c51f4166630eccf99fee1f7b921fd9f928870843ea1a1
+        url: https://api.github.com/repos/UZDoom/UZDoom/tarball/refs/tags/5.0.5
+        sha256: 540b7af67912b4953e061753cd91746550d0d8cb8972c9edf98bc5f4091a119a
         dest-filename: uzdoom.tar.gz
         x-checker-data:
           type: json
