@@ -77,7 +77,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/OpenEnroth/OpenEnroth.git
-        commit: 634974c64afd6b0a7d96fcad05c4a5167b3c3f64
+        commit: c256e6849c141ed0032cb3f56a8f68c329f4b895
         x-checker-data:
           type: json
           url: https://api.github.com/repos/openenroth/openenroth/tags
